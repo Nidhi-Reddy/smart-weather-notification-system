@@ -1,0 +1,13 @@
+{
+  "location": {
+    "name": "Mumbai",
+    "country": "India"
+  },
+  "current": {
+    "temp_c": 28.2,
+    "humidity": 85,
+    "condition": {
+      "text": "Cloudy"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Chennai",
+  "main": {
+    "temp": 31.5,
+    "humidity": 72
+  },
+  "weather": [
+    {
+      "description": "Sunny"
+    }
+  ],
+  "wind": {
+    "speed": 5.2
+  }
+}

@@ -1,0 +1,22 @@
+# Compiled output
+*.class
+out/
+bin/
+target/
+
+# Secrets & local configuration  (NEVER commit API keys)
+.env
+*.env
+!.env.example
+weather_config.properties
+*_key.txt
+working_key.txt
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
